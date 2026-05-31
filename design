@@ -1,0 +1,15 @@
+SLMCP = Simple-light-Mouse-Coordinates-Protocol
+
++-----------------------+
+|      Protocol Name    |
++-----------------------+
+|      X Coordinate     |
++-----------------------+
+|      Y Coordinate     |
++-----------------------+
+| Rght-Clcd | Left-Clcd | 
++-----------------------+
+\
+ \------> 0 | 1  or  0 | 0 Allowed
+ |
+ | -----> 1 | 1 Not Allowed
